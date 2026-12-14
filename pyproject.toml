@@ -36,6 +36,7 @@ Homepage = "https://github.com/jakejharris/context-folding"
 Repository = "https://github.com/jakejharris/context-folding"
 Issues = "https://github.com/jakejharris/context-folding/issues"
 Paper = "https://github.com/jakejharris/context-folding/blob/main/context-folding.pdf"
+DOI = "https://doi.org/10.5281/zenodo.25174623"
 
 [project.optional-dependencies]
 dev = ["pytest>=7.0"]

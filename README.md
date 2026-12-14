@@ -7,12 +7,13 @@
 *Jake Harris · JJH Digital · ORCID [0009-0004-4292-7223](https://orcid.org/0009-0004-4292-7223)*
 
 [![Paper](https://img.shields.io/badge/Paper-PDF%2C_16_pp-0B5FA5?style=flat-square&labelColor=182230)](context-folding.pdf)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25174623-0B5FA5?style=flat-square&labelColor=182230)](https://doi.org/10.5281/zenodo.25174623)
 [![Code license](https://img.shields.io/badge/Code-PolyForm_NC_1.0_%2B_Commercial-0F766E?style=flat-square&labelColor=182230)](LICENSE)
 [![Paper license](https://img.shields.io/badge/Paper_%26_Figures-CC--BY--4.0-0F766E?style=flat-square&labelColor=182230)](PAPER-LICENSE-CC-BY-4.0.txt)
 [![Python](https://img.shields.io/badge/Python-3.9%2B-475569?style=flat-square&labelColor=182230)](pyproject.toml)
 [![Verifier](https://img.shields.io/badge/Verifier-stdlib_only-C26D1A?style=flat-square&labelColor=182230)](#quickstart)
 
-[Paper (PDF)](context-folding.pdf) · [Quickstart](#quickstart) · [Results](#confirmatory-results) · [4-Spark Deployment](#4-spark-mla-deployment) · [Byte Ledger CLI](#byte-ledger-cli) · [Layout](#repository-layout) · [Citation](#citation)
+[Paper (PDF)](context-folding.pdf) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25174623) · [Quickstart](#quickstart) · [Results](#confirmatory-results) · [4-Spark Deployment](#4-spark-mla-deployment) · [Byte Ledger CLI](#byte-ledger-cli) · [Layout](#repository-layout) · [Citation](#citation)
 
 </div>
 
@@ -226,7 +227,9 @@ context-folding/
   title         = {Context Folding Compresses KV Caches},
   author        = {Jake Harris},
   year          = {2026},
-  howpublished  = {Preprint, JJH Digital},
+  howpublished  = {Zenodo Preprint, JJH Digital},
+  doi           = {10.5281/zenodo.25174623},
+  url           = {https://doi.org/10.5281/zenodo.25174623},
   note          = {ORCID: 0009-0004-4292-7223}
 }
 ```
