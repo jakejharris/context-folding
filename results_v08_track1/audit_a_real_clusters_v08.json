@@ -1,0 +1,431 @@
+{
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "split": "val",
+  "n_docs": 4,
+  "budget_pct": 15.0,
+  "eval_layers": [
+    0,
+    1,
+    4,
+    8,
+    12,
+    17,
+    22,
+    28,
+    32,
+    35
+  ],
+  "query_protocol": "strictly_causal_heldout_query_ids_only (q_pos >= doc_len, disjoint from document calibration queries)",
+  "wall_sec": 99.34,
+  "calibration_scope_separation": {
+    "all_36_layers": {
+      "clean_heads": 1456,
+      "fallback_heads": 0,
+      "total_head_events": 1456,
+      "compaction_calls": 728
+    },
+    "eval_10_layers": {
+      "clean_heads": 416,
+      "fallback_heads": 0,
+      "total_head_events": 416,
+      "compaction_calls": 208
+    },
+    "beta_indep_vs_beta_4band_abs_diff": {
+      "count": 80,
+      "mean": 0.24999676300212742,
+      "p50": 0.15743017941713333,
+      "p90": 0.5553937315940871,
+      "p99": 0.9741827881336206
+    }
+  },
+  "common_fixed_cluster_trace": {
+    "cf_4band": {
+      "signed_log_mass_err": {
+        "count": 435200,
+        "mean": -0.40161737521304663,
+        "p50": -0.1293385922908783,
+        "p90": 0.8705912530422217,
+        "p99": 2.255051512718204
+      },
+      "abs_log_mass_err": {
+        "count": 435200,
+        "mean": 0.9481143466594779,
+        "p50": 0.6006873548030853,
+        "p90": 2.1597287416458135,
+        "p99": 5.49365734577179
+      },
+      "attn_weighted_abs_log_mass_err": 1.8276644571835499,
+      "attn_weighted_signed_log_mass_err": -1.5094527678824108,
+      "per_doc_abs_mean": {
+        "values": [
+          0.9412219039772202,
+          0.9339010974125614,
+          0.9734061930476477,
+          0.9465157291570074
+        ],
+        "mean": 0.9487612308986092,
+        "std": 0.01491711646942715
+      },
+      "per_doc_attn_weighted_abs_mean": {
+        "values": [
+          1.9754209299907024,
+          1.5799544452118124,
+          2.152070366961805,
+          1.6258621717399078
+        ],
+        "mean": 1.833326978476057,
+        "std": 0.23928399727480285
+      },
+      "common_trace_attn_out_rel_err": {
+        "per_doc_values": [
+          0.2428449985815492,
+          0.21719836268265763,
+          0.22359140442425995,
+          0.23597029779036977
+        ],
+        "mean": 0.22990126586970916,
+        "std": 0.010069154207403987
+      },
+      "common_trace_attn_tv_dist": {
+        "per_doc_values": [
+          0.1570276413793529,
+          0.1424769487741163,
+          0.16779575479344203,
+          0.16233639715525128
+        ],
+        "mean": 0.15740918552554062,
+        "std": 0.009424376715955113
+      }
+    },
+    "indep_countonly": {
+      "signed_log_mass_err": {
+        "count": 435200,
+        "mean": -0.8601652715790689,
+        "p50": -0.3693748563528061,
+        "p90": 0.6339178919792176,
+        "p99": 1.4553047299385091
+      },
+      "abs_log_mass_err": {
+        "count": 435200,
+        "mean": 1.2064690917268779,
+        "p50": 0.6652546525001526,
+        "p90": 2.8679048299789476,
+        "p99": 7.975381522178655
+      },
+      "attn_weighted_abs_log_mass_err": 2.8140641440310263,
+      "attn_weighted_signed_log_mass_err": -2.4673809480985804,
+      "per_doc_abs_mean": {
+        "values": [
+          1.2227342701716437,
+          1.1961882776472272,
+          1.2167389764351537,
+          1.1879331185030213
+        ],
+        "mean": 1.2058986606892614,
+        "std": 0.014300370947833131
+      },
+      "per_doc_attn_weighted_abs_mean": {
+        "values": [
+          2.5520761692287377,
+          3.2618149496452014,
+          3.02128635815972,
+          2.040348875563049
+        ],
+        "mean": 2.718881588149177,
+        "std": 0.4675617525475149
+      },
+      "common_trace_attn_out_rel_err": {
+        "per_doc_values": [
+          0.24409182915319144,
+          0.21918375522608669,
+          0.23834153747080564,
+          0.2423020770596803
+        ],
+        "mean": 0.23597979972744101,
+        "std": 0.00991792730526262
+      },
+      "common_trace_attn_tv_dist": {
+        "per_doc_values": [
+          0.16859451420289762,
+          0.1544784685791621,
+          0.17489514363537637,
+          0.16891851453550866
+        ],
+        "mean": 0.16672166023823617,
+        "std": 0.007500588703904186
+      }
+    },
+    "plain_logn": {
+      "signed_log_mass_err": {
+        "count": 435200,
+        "mean": -0.5075300830496503,
+        "p50": -0.005837678909301758,
+        "p90": 1.0005695939064028,
+        "p99": 1.8077835154533417
+      },
+      "abs_log_mass_err": {
+        "count": 435200,
+        "mean": 1.1604868278251823,
+        "p50": 0.7102856636047363,
+        "p90": 2.539501476287842,
+        "p99": 7.903896517753602
+      },
+      "attn_weighted_abs_log_mass_err": 2.8616116523120896,
+      "attn_weighted_signed_log_mass_err": -2.3062625371069627,
+      "per_doc_abs_mean": {
+        "values": [
+          1.17831940834678,
+          1.1525849307741738,
+          1.1764921123202656,
+          1.1314955664386686
+        ],
+        "mean": 1.159723004469972,
+        "std": 0.019201364333959865
+      },
+      "per_doc_attn_weighted_abs_mean": {
+        "values": [
+          2.5133872270887987,
+          3.3200682154303522,
+          3.182071669203188,
+          2.01872301129596
+        ],
+        "mean": 2.758562530754575,
+        "std": 0.52491000856172
+      },
+      "common_trace_attn_out_rel_err": {
+        "per_doc_values": [
+          0.29403269408395183,
+          0.2715261232604958,
+          0.28573204403419367,
+          0.28464096282785667
+        ],
+        "mean": 0.2839829560516245,
+        "std": 0.008057018669968455
+      },
+      "common_trace_attn_tv_dist": {
+        "per_doc_values": [
+          0.20061416900970994,
+          0.18598247124719322,
+          0.20792866020296516,
+          0.1975039956626204
+        ],
+        "mean": 0.19800732403062216,
+        "std": 0.007906942773582133
+      }
+    },
+    "coupled_beta_legacy": {
+      "signed_log_mass_err": {
+        "count": 435200,
+        "mean": -0.7074676666295786,
+        "p50": -0.24696499109268188,
+        "p90": 0.8032063126564037,
+        "p99": 1.8077884173393268
+      },
+      "abs_log_mass_err": {
+        "count": 435200,
+        "mean": 1.1753489685876926,
+        "p50": 0.6804298162460327,
+        "p90": 2.7124976873397832,
+        "p99": 7.672229361534129
+      },
+      "attn_weighted_abs_log_mass_err": 2.7370459820338917,
+      "attn_weighted_signed_log_mass_err": -2.3078524592510408,
+      "per_doc_abs_mean": {
+        "values": [
+          1.1898881733914133,
+          1.1652842925637907,
+          1.187748284538975,
+          1.1564651347729615
+        ],
+        "mean": 1.1748464713167852,
+        "std": 0.014335431466855736
+      },
+      "per_doc_attn_weighted_abs_mean": {
+        "values": [
+          2.445391106191048,
+          3.176260980486226,
+          2.94667451082127,
+          2.013987850664258
+        ],
+        "mean": 2.6455786120407003,
+        "std": 0.45035109742172574
+      },
+      "common_trace_attn_out_rel_err": {
+        "per_doc_values": [
+          0.2734218123025556,
+          0.24660877301397374,
+          0.26409081481986507,
+          0.2659347814093239
+        ],
+        "mean": 0.2625140453864296,
+        "std": 0.00982528250386577
+      },
+      "common_trace_attn_tv_dist": {
+        "per_doc_values": [
+          0.17292820568543787,
+          0.16537828330879578,
+          0.18481261248421105,
+          0.1795202684134636
+        ],
+        "mean": 0.17565984247297706,
+        "std": 0.00727750619556801
+      }
+    }
+  },
+  "final_cluster_diagnostics": {
+    "sampling_scope": "Up to 64 final multi-member clusters per (doc, eval_layer, kv_head), stride-4 over held-out (GQA head x query_pos) pairs",
+    "n_sampled_final_clusters": 5120,
+    "n_query_cluster_samples": 435200,
+    "mean_over_members_logit_deviation": {
+      "aggregation": "mean_{j in cluster} |z_j(q) - z_leader(q)| per sampled final cluster & held-out query",
+      "unweighted": {
+        "count": 435200,
+        "mean": 1.4178721254620306,
+        "p50": 1.1405534744262695,
+        "p90": 2.7065423965454123,
+        "p99": 5.734503660202027
+      },
+      "attn_weighted_mean": 2.4954632231354403
+    },
+    "conditional_value_error_norm": {
+      "aggregation": "||v_bar(q) - v_leader|| / mean||v_doc|| per sampled final cluster & held-out query",
+      "stats": {
+        "count": 435200,
+        "mean": 0.4371593942759451,
+        "p50": 0.4025341123342514,
+        "p90": 0.7690920770168305,
+        "p99": 1.2680817818641672
+      }
+    }
+  },
+  "assigned_survivor_post_selection_audit": {
+    "total_assigned_pairs": 202432,
+    "quantile_sampling_note": "Exact counts/fractions/means computed over 100% of assigned pairs; quantiles over stride-4 pair subsample (stride-32 for pair x query logit dev).",
+    "d_min_pre_removal": {
+      "count": 50620,
+      "mean": 35.27287284236141,
+      "p50": 29.84453582763672,
+      "p90": 79.70164184570312,
+      "p99": 117.51008728027331
+    },
+    "d_assigned_post_selection": {
+      "count": 50620,
+      "mean": 56.19957283182796,
+      "p50": 52.17814636230469,
+      "p90": 105.23688354492187,
+      "p99": 182.78085479736305
+    },
+    "d_jump_post_minus_pre": {
+      "count": 50620,
+      "mean": 20.926700658357365,
+      "p50": 10.932868957519531,
+      "p90": 53.05901947021484,
+      "p99": 133.05874359130843
+    },
+    "jump_gt_1e4_frac": 0.7298401438507746,
+    "d_assigned_gt_2x_dmin_frac": 0.4146288133656011,
+    "assigned_norm_ratio": {
+      "count": 50620,
+      "mean": 1.0537467271289727,
+      "p50": 1.032731533050537,
+      "p90": 1.134163236618042,
+      "p99": 1.283252404928207
+    },
+    "assigned_norm_ratio_ge2_count": 0,
+    "assigned_norm_ratio_ge2_frac": 0.0,
+    "assigned_norm_ratio_ge5_count": 0,
+    "assigned_dmin_small_count": 6228,
+    "assigned_dmin_small_norm_ge2_count": 0,
+    "pair_level_value_dist_norm": {
+      "exact_mean_all_pairs": 0.7077629123727543,
+      "quantiles_stride4": {
+        "count": 50620,
+        "mean": 0.706296944464268,
+        "p50": 0.7211658954620361,
+        "p90": 0.9913984835147857,
+        "p99": 1.3903858661651611
+      }
+    },
+    "pair_level_heldout_logit_dev": {
+      "heldout_queries_per_doc": 8,
+      "total_pair_query_evals": 12955648,
+      "exact_mean": 2.0009273537495,
+      "quantiles_stride32": {
+        "count": 404864,
+        "mean": 1.9951118839029405,
+        "p50": 1.457923412322998,
+        "p90": 4.3151532173156735,
+        "p99": 9.308187875747674
+      }
+    },
+    "cluster_size_m": {
+      "count": 58718,
+      "mean": 3.447528866787016,
+      "p50": 2.0,
+      "p90": 6.0,
+      "p99": 19.0
+    }
+  },
+  "by_layer_common_trace_out_err": {
+    "0": {
+      "cf_4band": 0.6440784533602282,
+      "indep_countonly": 0.731630551091546,
+      "plain_logn": 0.7084786988209303,
+      "coupled_beta_legacy": 0.7889645130657728
+    },
+    "1": {
+      "cf_4band": 0.12200681978343603,
+      "indep_countonly": 0.13556141636389143,
+      "plain_logn": 0.13661423334440984,
+      "coupled_beta_legacy": 0.14676606792764849
+    },
+    "4": {
+      "cf_4band": 0.1987396081423332,
+      "indep_countonly": 0.17700453444224823,
+      "plain_logn": 0.23757917918461743,
+      "coupled_beta_legacy": 0.29951190581418546
+    },
+    "8": {
+      "cf_4band": 0.25260898805196014,
+      "indep_countonly": 0.25028476312393594,
+      "plain_logn": 0.3377438471015707,
+      "coupled_beta_legacy": 0.28687903121634223
+    },
+    "12": {
+      "cf_4band": 0.10867945081639953,
+      "indep_countonly": 0.11189349473467754,
+      "plain_logn": 0.18804454222074984,
+      "coupled_beta_legacy": 0.1159900771726183
+    },
+    "17": {
+      "cf_4band": 0.14513714503546532,
+      "indep_countonly": 0.13797093531568808,
+      "plain_logn": 0.2065444849409259,
+      "coupled_beta_legacy": 0.1455851293178378
+    },
+    "22": {
+      "cf_4band": 0.21632248913314578,
+      "indep_countonly": 0.2134662174852565,
+      "plain_logn": 0.2818693003636059,
+      "coupled_beta_legacy": 0.22125865626885036
+    },
+    "28": {
+      "cf_4band": 0.16207715188861851,
+      "indep_countonly": 0.16383514768086196,
+      "plain_logn": 0.20047765811982304,
+      "coupled_beta_legacy": 0.17681434162394213
+    },
+    "32": {
+      "cf_4band": 0.22857638571603114,
+      "indep_countonly": 0.23123337657820872,
+      "plain_logn": 0.30140189866994177,
+      "coupled_beta_legacy": 0.2344888204434777
+    },
+    "35": {
+      "cf_4band": 0.22277001878794503,
+      "indep_countonly": 0.2059338987311896,
+      "plain_logn": 0.24224411941352575,
+      "coupled_beta_legacy": 0.20942970765480662
+    }
+  }
+}

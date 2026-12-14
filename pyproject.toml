@@ -1,0 +1,62 @@
+[build-system]
+requires = ["setuptools>=77.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "query-blind-kv-ledger"
+version = "1.0.0"
+description = "Strict all-buffer retained-session byte ledger, Eq. 9 KV budget calculator, and confirm_v08 verifier for Context Folding."
+readme = "README.md"
+license = "PolyForm-Noncommercial-1.0.0"
+license-files = ["LICENSE", "NOTICE", "COMMERCIAL-LICENSE.md"]
+authors = [
+  {name = "Jake Harris", email = "jake@jjhdigital.com"},
+]
+requires-python = ">=3.9"
+keywords = [
+  "kv-cache",
+  "llm-inference",
+  "context-folding",
+  "query-blind",
+  "memory-accounting",
+]
+classifiers = [
+  "Intended Audience :: Science/Research",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/jakejharris/context-folding"
+Repository = "https://github.com/jakejharris/context-folding"
+Issues = "https://github.com/jakejharris/context-folding/issues"
+Paper = "https://github.com/jakejharris/context-folding/blob/main/context-folding.pdf"
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+torch = ["torch>=2.0"]
+code = [
+  "torch>=2.0",
+  "transformers>=4.45",
+  "numpy>=1.24",
+  "scipy>=1.10",
+  "pytest>=7.0",
+]
+
+[project.scripts]
+kv-ledger = "kv_ledger.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["kv_ledger*"]
+
+[tool.setuptools.package-data]
+kv_ledger = ["data/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests_ledger"]
+addopts = "-q"

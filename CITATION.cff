@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, dataset manifest, or paper, please cite it as below."
+type: software
+title: "Context Folding Compresses KV Caches"
+authors:
+  - family-names: "Harris"
+    given-names: "Jake"
+    email: "jake@jjhdigital.com"
+    affiliation: "JJH Digital"
+    orcid: "https://orcid.org/0009-0004-4292-7223"
+version: "1.0.0"
+date-released: "2026-12-13"
+repository-code: "https://github.com/jakejharris/context-folding"
+url: "https://github.com/jakejharris/context-folding"
+license: "PolyForm-Noncommercial-1.0.0"
+# Commercial licensing is also available from JJH Digital; see COMMERCIAL-LICENSE.md.
+keywords:
+  - "KV cache compression"
+  - "long-context inference"
+  - "large language models"
+  - "query-blind evaluation"
+  - "context folding"

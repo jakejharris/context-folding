@@ -1,0 +1,64 @@
+{
+  "schema": "confirm_v08_source_registry_v1",
+  "created_utc": "2026-12-11T22:10:13.496564+00:00",
+  "prior_use_attestation": "Independent confirmatory corpus built strictly from public HuggingFace rajpurkar/squad (train split) and Salesforce/wikitext (wikitext-103-raw-v1). NEVER used in v07/v08 development, validation, hyperparameter tuning, or any prior model evaluation. 0% article-title overlap and 0% 24-word shingle overlap verified against val, test, blind_test, and packaged SQuAD v2.0 dev.",
+  "disjointness_verification": {
+    "forbidden_reference_titles_checked": 35,
+    "forbidden_reference_shingles_checked": 382773,
+    "squad_train_articles_excluded_for_overlap": 3,
+    "wikitext_articles_scanned": 718,
+    "wikitext_articles_rejected_for_overlap": 13,
+    "long_qa_vs_ruler_qa_title_overlap": 0,
+    "confirm_v08_vs_val_test_blind_title_overlap": 0,
+    "confirm_v08_vs_val_test_blind_shingle24_overlap": 0
+  },
+  "datasets": {
+    "long_qa": {
+      "path": "benchmarks/data/confirm_v08/long_qa_confirm_v08.json.gz",
+      "gz_bytes": 371725,
+      "raw_bytes": 989426,
+      "gz_sha256": "c3c7e7bf96ef254c819e4e0bb316f924c74a981bc68d15679a10047d0a45bb19",
+      "raw_sha256": "b5a45badbe70a0068eda459cb697379ba2f4ada5f8d06dd44068c05f22346ee5",
+      "upstream_source": "huggingface:rajpurkar/squad (split=train, disjoint half A)",
+      "n_items": 218,
+      "n_unique_articles": 218,
+      "n_distractor_passages": 872,
+      "target_distractor_format": "IDENTICAL: [DOCUMENT: <article_title>]\\n<passage>"
+    },
+    "ruler_qa": {
+      "path": "benchmarks/data/confirm_v08/ruler_qa_confirm_v08.json.gz",
+      "gz_bytes": 2559986,
+      "raw_bytes": 7128434,
+      "gz_sha256": "f0e97a64ee46ef25113c0870be1a30a3511fc3ce7b38d394ec9952ff468e838a",
+      "raw_sha256": "cabc364ab2f803edb091c5bed1d626de196cd993f5c425a22f080840108d0279",
+      "upstream_source": "huggingface:rajpurkar/squad (split=train, disjoint half B)",
+      "n_items": 219,
+      "n_unique_articles": 219,
+      "n_paragraphs": 9371
+    },
+    "long_ppl": {
+      "path": "benchmarks/data/confirm_v08/long_ppl_confirm_v08.jsonl.gz",
+      "gz_bytes": 4402387,
+      "raw_bytes": 12165053,
+      "gz_sha256": "88a8d129346991054643775675f780808c63b9c039f0dfca04088d598393f7f7",
+      "raw_sha256": "df2d21c775477a4c6bbcbce0b213c60a3d95795c9ff0c61882d000f1732def41",
+      "upstream_source": "huggingface:Salesforce/wikitext (wikitext-103-raw-v1)",
+      "n_docs": 136,
+      "n_unique_wiki_articles": 680,
+      "qwen2_5_3b_tokens_min": 17202,
+      "qwen2_5_3b_tokens_max": 30150,
+      "smollm2_1_7b_tokens_min": 17456,
+      "smollm2_1_7b_tokens_max": 31331
+    },
+    "haystack": {
+      "path": "benchmarks/data/confirm_v08/haystack_confirm_v08.json.gz",
+      "gz_bytes": 77569,
+      "raw_bytes": 250062,
+      "gz_sha256": "f613f6de4219e328ae34ce3ff01d6dbfb58fc128d13d3134a6b9f574c1932203",
+      "raw_sha256": "8d6ecdf753d3bccb91e846be4f3f5e17484ebc7a4f0cb8141db1bb5eb67181d6",
+      "upstream_source": "frozen confirm_v08 domain logs + openai/gsm8k train[4000:4400] + disjoint technical excerpts",
+      "n_haystack_paragraphs": 511,
+      "n_gsm8k_stories": 400
+    }
+  }
+}

@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="468.0pt" height="222.0pt" viewBox="0 0 468.0 222.0">
+  <title>Context Folding Lifecycle, Equal-Cap Byte Ledger, and Transactional Replay</title>
+  <style>
+    text { font-family: "Liberation Sans", Arial, Arimo, Helvetica, "Nimbus Sans", sans-serif; fill: #182230; }
+    .t8 { font-size: 8px; }
+    .t9 { font-size: 9px; }
+    .t10 { font-size: 10px; }
+    .b { font-weight: 700; }
+    .slate { fill: #5B6778; }
+    .cobalt { fill: #0B5FA5; }
+    .teal { fill: #0F766E; }
+    .amber { fill: #A35A12; }
+    .verm { fill: #B83B2A; }
+    .white { fill: #FFFFFF; }
+  </style>
+  <rect x="0" y="0" width="468.0" height="222.0" fill="#FFFFFF"/>
+  <text x="0.00" y="9.00" class="t9 b" xml:space="preserve">(a) Query-Blind Prefill → Query-Time Replay</text>
+  <rect x="0.50" y="29.00" width="34.90" height="14.00" rx="2" fill="#FFFFFF" stroke="#64748B" stroke-width="0.7"/>
+  <text x="17.95" y="38.90" class="t8" text-anchor="middle" xml:space="preserve">Reset</text>
+  <rect x="48.40" y="29.00" width="90.02" height="14.00" rx="2" fill="#EDF4FA" stroke="#0B5FA5" stroke-width="0.7"/>
+  <text x="93.41" y="38.90" class="t8" text-anchor="middle" xml:space="preserve">Compress (BF16/Q4)</text>
+  <rect x="151.42" y="29.00" width="45.72" height="14.00" rx="2" fill="#EDF4FA" stroke="#0B5FA5" stroke-width="0.7"/>
+  <text x="174.28" y="38.90" class="t8" text-anchor="middle" xml:space="preserve">Freeze β</text>
+  <rect x="113.32" y="53.00" width="83.82" height="14.00" rx="2" fill="#FFFFFF" stroke="#C26D1A" stroke-width="0.7" stroke-dasharray="2.4,1.6"/>
+  <text x="155.23" y="62.90" class="t8" text-anchor="middle" xml:space="preserve">Opt. Snap 21.6 MiB</text>
+  <rect x="231.14" y="29.00" width="62.92" height="14.00" rx="2" fill="#EAF4F2" stroke="#0F766E" stroke-width="0.7"/>
+  <text x="262.60" y="38.90" class="t8" text-anchor="middle" xml:space="preserve">Observe Q</text>
+  <rect x="316.77" y="29.00" width="54.46" height="14.00" rx="2" fill="#EAF4F2" stroke="#0F766E" stroke-width="0.7"/>
+  <text x="344.00" y="38.90" class="t8" text-anchor="middle" xml:space="preserve">CSR Route</text>
+  <rect x="393.93" y="29.00" width="73.57" height="14.00" rx="2" fill="#EAF4F2" stroke="#0F766E" stroke-width="0.7"/>
+  <text x="430.72" y="38.90" class="t8" text-anchor="middle" xml:space="preserve">Re-encode</text>
+  <rect x="393.93" y="53.00" width="73.57" height="14.00" rx="2" fill="#EAF4F2" stroke="#0F766E" stroke-width="0.7"/>
+  <text x="430.72" y="62.90" class="t8" text-anchor="middle" xml:space="preserve">Reserve/Commit</text>
+  <rect x="316.77" y="53.00" width="54.46" height="14.00" rx="2" fill="#EAF4F2" stroke="#0F766E" stroke-width="0.7"/>
+  <text x="344.00" y="62.90" class="t8" text-anchor="middle" xml:space="preserve">Answer</text>
+  <rect x="231.14" y="53.00" width="62.92" height="14.00" rx="2" fill="#FFFFFF" stroke="#C26D1A" stroke-width="0.7" stroke-dasharray="2.4,1.6"/>
+  <text x="262.60" y="62.90" class="t8" text-anchor="middle" xml:space="preserve">Restore Snap</text>
+  <path d="M 37.20 36.00 L 42.70 36.00" fill="none" stroke="#182230" stroke-width="0.8" stroke-linejoin="round"/>
+  <path d="M 46.60 36.00 L 42.40 37.68 L 42.40 34.32 Z" fill="#182230"/>
+  <path d="M 140.22 36.00 L 145.72 36.00" fill="none" stroke="#182230" stroke-width="0.8" stroke-linejoin="round"/>
+  <path d="M 149.62 36.00 L 145.42 37.68 L 145.42 34.32 Z" fill="#182230"/>
+  <path d="M 198.94 36.00 L 225.44 36.00" fill="none" stroke="#182230" stroke-width="0.8" stroke-linejoin="round"/>
+  <path d="M 229.34 36.00 L 225.14 37.68 L 225.14 34.32 Z" fill="#182230"/>
+  <path d="M 295.86 36.00 L 311.07 36.00" fill="none" stroke="#182230" stroke-width="0.8" stroke-linejoin="round"/>
+  <path d="M 314.97 36.00 L 310.77 37.68 L 310.77 34.32 Z" fill="#182230"/>
+  <path d="M 373.03 36.00 L 388.23 36.00" fill="none" stroke="#182230" stroke-width="0.8" stroke-linejoin="round"/>
+  <path d="M 392.13 36.00 L 387.93 37.68 L 387.93 34.32 Z" fill="#182230"/>
+  <path d="M 430.72 44.80 L 430.72 47.30" fill="none" stroke="#182230" stroke-width="0.8" stroke-linejoin="round"/>
+  <path d="M 430.72 51.20 L 429.04 47.00 L 432.40 47.00 Z" fill="#182230"/>
+  <path d="M 392.13 60.00 L 376.93 60.00" fill="none" stroke="#182230" stroke-width="0.8" stroke-linejoin="round"/>
+  <path d="M 373.03 60.00 L 377.23 58.32 L 377.23 61.68 Z" fill="#182230"/>
+  <path d="M 174.28 44.80 L 174.28 47.30" fill="none" stroke="#C26D1A" stroke-width="0.8" stroke-dasharray="2.6,1.8" stroke-linejoin="round"/>
+  <path d="M 174.28 51.20 L 172.60 47.00 L 175.96 47.00 Z" fill="#C26D1A"/>
+  <path d="M 198.94 60.00 L 225.44 60.00" fill="none" stroke="#C26D1A" stroke-width="0.8" stroke-dasharray="2.6,1.8" stroke-linejoin="round"/>
+  <path d="M 229.34 60.00 L 225.14 61.68 L 225.14 58.32 Z" fill="#C26D1A"/>
+  <path d="M 314.97 60.00 L 299.76 60.00" fill="none" stroke="#C26D1A" stroke-width="0.8" stroke-dasharray="2.6,1.8" stroke-linejoin="round"/>
+  <path d="M 295.86 60.00 L 300.06 58.32 L 300.06 61.68 Z" fill="#C26D1A"/>
+  <path d="M 262.60 51.20 L 262.60 48.70" fill="none" stroke="#C26D1A" stroke-width="0.8" stroke-dasharray="2.6,1.8" stroke-linejoin="round"/>
+  <path d="M 262.60 44.80 L 264.28 49.00 L 260.92 49.00 Z" fill="#C26D1A"/>
+  <line x1="214.14" y1="26.50" x2="214.14" y2="32.00" stroke="#182230" stroke-width="0.9" stroke-dasharray="2.2,1.8"/>
+  <line x1="214.14" y1="40.00" x2="214.14" y2="56.00" stroke="#182230" stroke-width="0.9" stroke-dasharray="2.2,1.8"/>
+  <line x1="214.14" y1="64.00" x2="214.14" y2="70.00" stroke="#182230" stroke-width="0.9" stroke-dasharray="2.2,1.8"/>
+  <text x="214.14" y="21.00" class="t8" text-anchor="middle" xml:space="preserve"><tspan class="b">Query arrives</tspan><tspan class="slate"> · No doc-time Q</tspan></text>
+  <line x1="242.97" y1="77.40" x2="255.97" y2="77.40" stroke="#C26D1A" stroke-width="0.8" stroke-dasharray="2.6,1.8"/>
+  <text x="260.97" y="80.20" class="t8 amber" xml:space="preserve">Optional multi-query reuse · 18–26 ms bit-exact restore</text>
+  <line x1="0.00" y1="90.00" x2="468.00" y2="90.00" stroke="#E2E8F0" stroke-width="0.7"/>
+  <text x="0.00" y="103.00" class="t9 b" xml:space="preserve">(b) Equal-Cap 15% Byte Ledger</text>
+  <text x="0.00" y="113.50" class="t8 slate" xml:space="preserve">Qwen2.5-3B 4K · cap 21.59 MiB · all active buffers</text>
+  <text x="0.00" y="128.00" class="t8" xml:space="preserve"><tspan class="b">CF-Count-Realloc</tspan><tspan class="slate"> · 24 B meta · 425 L0</tspan></text>
+  <rect x="0.00" y="133.50" width="64.78" height="11.00" fill="#CBD5E1"/>
+  <rect x="64.78" y="133.50" width="4.34" height="11.00" fill="#94A3B8"/>
+  <rect x="69.12" y="133.50" width="133.32" height="11.00" fill="#0B5FA5"/>
+  <rect x="202.44" y="133.50" width="9.40" height="11.00" fill="#0F766E"/>
+  <rect x="211.85" y="133.50" width="14.13" height="11.00" fill="#E3BE97"/>
+  <text x="75.12" y="141.90" class="t8 b white" xml:space="preserve">1,547 std slots</text>
+  <text x="0.00" y="158.00" class="t8" xml:space="preserve"><tspan class="b">CF-Witness+Val</tspan><tspan class="slate"> · 417 L0 (−8) + 231 L0 residuals</tspan></text>
+  <rect x="0.00" y="163.50" width="64.78" height="11.00" fill="#CBD5E1"/>
+  <rect x="64.78" y="163.50" width="4.34" height="11.00" fill="#94A3B8"/>
+  <rect x="69.12" y="163.50" width="133.32" height="11.00" fill="#0B5FA5"/>
+  <rect x="202.44" y="163.50" width="9.40" height="11.00" fill="#0F766E"/>
+  <rect x="211.85" y="163.50" width="14.13" height="11.00" fill="#E3BE97"/>
+  <text x="75.12" y="171.90" class="t8 b white" xml:space="preserve">1,547 std slots</text>
+  <text x="0.00" y="188.00" class="t8" xml:space="preserve"><tspan class="b">CF-Phase</tspan><tspan class="slate"> · 44 B meta · 416 L0</tspan></text>
+  <rect x="0.00" y="193.50" width="64.78" height="11.00" fill="#CBD5E1"/>
+  <rect x="64.78" y="193.50" width="4.25" height="11.00" fill="#94A3B8"/>
+  <rect x="69.03" y="193.50" width="133.32" height="11.00" fill="#0B5FA5"/>
+  <rect x="202.35" y="193.50" width="23.64" height="11.00" fill="#E3BE97"/>
+  <text x="75.03" y="201.90" class="t8 b white" xml:space="preserve">1,445 std slots</text>
+  <text x="220.00" y="128.00" class="t8 b teal" text-anchor="end" xml:space="preserve">+7.1% std slots</text>
+  <text x="220.00" y="188.00" class="t8 amber" text-anchor="end" xml:space="preserve">Meta+Log</text>
+  <line x1="226.00" y1="131.00" x2="226.00" y2="207.00" stroke="#182230" stroke-width="0.8" stroke-dasharray="2.2,1.8"/>
+  <text x="32.39" y="216.50" class="t8 slate" text-anchor="middle" xml:space="preserve">Sinks+W</text>
+  <text x="66.90" y="216.50" class="t8 slate" text-anchor="middle" xml:space="preserve">L0</text>
+  <text x="135.69" y="216.50" class="t8 slate" text-anchor="middle" xml:space="preserve">L1–35 Q4</text>
+  <text x="226.00" y="216.50" class="t8 slate" text-anchor="end" xml:space="preserve">15% cap</text>
+  <line x1="238.00" y1="96.00" x2="238.00" y2="218.00" stroke="#E2E8F0" stroke-width="0.7"/>
+  <text x="250.00" y="103.00" class="t9 b" xml:space="preserve">(c) Transactional Replay (Eq. 4)</text>
+  <text x="250.00" y="113.50" class="t8 slate" xml:space="preserve">All-split stress case · planned before any edit</text>
+  <text x="250.00" y="128.00" class="t8" xml:space="preserve"><tspan class="slate">Unchecked demand: </tspan><tspan>2 × 256 = 512 &gt; 416 slots</tspan></text>
+  <rect x="250.00" y="133.50" width="177.12" height="11.00" fill="#E2E8F0"/>
+  <rect x="427.12" y="133.50" width="40.88" height="11.00" fill="#FAECE9"/>
+  <text x="338.56" y="141.90" class="t8" text-anchor="middle" xml:space="preserve">416 slots</text>
+  <text x="447.56" y="141.90" class="t8 b verm" text-anchor="middle" xml:space="preserve">−96</text>
+  <text x="250.00" y="158.00" class="t8" xml:space="preserve"><tspan class="slate">Pre-validated: </tspan><tspan>208 of 256 splits accepted</tspan></text>
+  <rect x="250.00" y="163.50" width="88.56" height="11.00" fill="#0B5FA5"/>
+  <rect x="338.56" y="163.50" width="88.56" height="11.00" fill="#0F766E"/>
+  <text x="294.28" y="171.90" class="t8 b white" text-anchor="middle" xml:space="preserve">208 Src</text>
+  <text x="382.84" y="171.90" class="t8 b white" text-anchor="middle" xml:space="preserve">208 Vic</text>
+  <rect x="430.62" y="164.00" width="36.88" height="10.00" fill="#FFFFFF" stroke="#94A3B8" stroke-width="0.7" stroke-dasharray="2.2,1.6"/>
+  <text x="449.06" y="171.90" class="t8 slate" text-anchor="middle" xml:space="preserve">48 rej.</text>
+  <line x1="427.12" y1="131.00" x2="427.12" y2="177.00" stroke="#182230" stroke-width="0.8" stroke-dasharray="2.2,1.8"/>
+  <text x="250.00" y="204.00" class="t8" xml:space="preserve"><tspan class="slate">Donor surplus </tspan><tspan class="b">N − M + K ≥ K</tspan></text>
+  <text x="250.00" y="216.50" class="t8" xml:space="preserve"><tspan class="b">876,918 swaps · </tspan><tspan class="b teal">0 aborts</tspan></text>
+</svg>

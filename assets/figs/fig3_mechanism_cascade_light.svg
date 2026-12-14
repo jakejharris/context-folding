@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 228" width="496" height="228" role="img" aria-label="Audit A Common-Trace Readout Paradox and 10-Layer Means After Layer 0 Changes">
+  <title>Audit A Common-Trace Readout Paradox and 10-Layer Means After Layer 0 Changes</title>
+  <style>
+    text { font-family: "Liberation Sans", Arial, Arimo, Helvetica, "Nimbus Sans", sans-serif; fill: #182230; }
+    .t8 { font-size: 8px; }
+    .t9 { font-size: 9px; }
+    .t10 { font-size: 10px; }
+    .b { font-weight: 700; }
+    .slate { fill: #5B6778; }
+    .cobalt { fill: #0B5FA5; }
+    .teal { fill: #0F766E; }
+    .amber { fill: #A35A12; }
+    .verm { fill: #B83B2A; }
+    .white { fill: #FFFFFF; }
+  </style>
+  <rect width="496" height="228" fill="#FFFFFF"/>
+  <rect x="0.5" y="0.5" width="495" height="227" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <g transform="translate(14, 14)">
+    <text x="0.00" y="9.00" class="t9 b" xml:space="preserve">(a) Common-Trace Paradox</text>
+    <text x="0.00" y="20.00" class="t8 slate" xml:space="preserve">Frozen trace · 4 docs · 10 layers (lower is better)</text>
+    <text x="0.00" y="37.00" class="t8 b" xml:space="preserve">Mean |log-mass err| (nats)</text>
+    <text x="52.00" y="48.90" class="t8 slate" text-anchor="end" xml:space="preserve">Plain log n</text>
+    <rect x="56.00" y="42.00" width="62.00" height="8.00" fill="#B4BFCD"/>
+    <text x="125.00" y="48.90" class="t8" xml:space="preserve">1.16</text>
+    <text x="52.00" y="59.90" class="t8 b" text-anchor="end" xml:space="preserve">Calib. Count</text>
+    <rect x="56.00" y="53.00" width="64.47" height="8.00" fill="#0B5FA5"/>
+    <text x="125.00" y="59.90" class="t8" xml:space="preserve"><tspan class="b">1.21</tspan><tspan class="b verm">  ↑ +0.05</tspan></text>
+    <text x="52.00" y="70.90" class="t8 slate" text-anchor="end" xml:space="preserve">4-Band Phase</text>
+    <rect x="56.00" y="64.00" width="50.72" height="8.00" fill="#E3BE97"/>
+    <text x="125.00" y="70.90" class="t8" xml:space="preserve">0.95</text>
+    <text x="0.00" y="88.00" class="t8 b" xml:space="preserve">Attention TV</text>
+    <text x="52.00" y="99.90" class="t8 slate" text-anchor="end" xml:space="preserve">Plain log n</text>
+    <rect x="56.00" y="93.00" width="62.00" height="8.00" fill="#B4BFCD"/>
+    <text x="125.00" y="99.90" class="t8" xml:space="preserve">0.198</text>
+    <text x="52.00" y="110.90" class="t8 b" text-anchor="end" xml:space="preserve">Calib. Count</text>
+    <rect x="56.00" y="104.00" width="52.20" height="8.00" fill="#0B5FA5"/>
+    <text x="125.00" y="110.90" class="t8" xml:space="preserve"><tspan class="b">0.167</tspan></text>
+    <text x="52.00" y="121.90" class="t8 slate" text-anchor="end" xml:space="preserve">4-Band Phase</text>
+    <rect x="56.00" y="115.00" width="49.29" height="8.00" fill="#E3BE97"/>
+    <text x="125.00" y="121.90" class="t8" xml:space="preserve">0.157</text>
+    <text x="0.00" y="139.00" class="t8 b" xml:space="preserve">Relative output L2</text>
+    <text x="52.00" y="150.90" class="t8 slate" text-anchor="end" xml:space="preserve">Plain log n</text>
+    <rect x="56.00" y="144.00" width="62.00" height="8.00" fill="#B4BFCD"/>
+    <text x="125.00" y="150.90" class="t8" xml:space="preserve">0.284</text>
+    <text x="52.00" y="161.90" class="t8 b" text-anchor="end" xml:space="preserve">Calib. Count</text>
+    <rect x="56.00" y="155.00" width="51.52" height="8.00" fill="#0B5FA5"/>
+    <text x="125.00" y="161.90" class="t8" xml:space="preserve"><tspan class="b">0.236</tspan></text>
+    <text x="52.00" y="172.90" class="t8 slate" text-anchor="end" xml:space="preserve">4-Band Phase</text>
+    <rect x="56.00" y="166.00" width="50.19" height="8.00" fill="#E3BE97"/>
+    <text x="125.00" y="172.90" class="t8" xml:space="preserve">0.230</text>
+    <line x1="118.00" y1="40.00" x2="118.00" y2="177.00" stroke="#64748B" stroke-width="0.6" stroke-dasharray="1.6,1.8"/>
+    <text x="0.00" y="192.00" class="t8 b cobalt" xml:space="preserve">Count captures 88.8% of Phase’s L2 gain</text>
+    <line x1="191.00" y1="2.00" x2="191.00" y2="196.00" stroke="#E2E8F0" stroke-width="0.7"/>
+    <text x="200.00" y="9.00" class="t9 b" xml:space="preserve">(b) 10-Layer Means After L0 Changes (4 docs)</text>
+    <text x="200.00" y="20.00" class="t8 slate" xml:space="preserve">Left: relative L2 norms (lower is better) · Right: signed sq. cross-term</text>
+    <text x="214.00" y="122.80" class="t8 slate" text-anchor="end" xml:space="preserve">0.0</text>
+    <text x="214.00" y="89.47" class="t8 slate" text-anchor="end" xml:space="preserve">0.1</text>
+    <text x="214.00" y="56.13" class="t8 slate" text-anchor="end" xml:space="preserve">0.2</text>
+    <rect x="223.50" y="45.46" width="13.00" height="74.54" fill="#0B5FA5"/>
+    <line x1="223.50" y1="86.67" x2="236.50" y2="86.67" stroke="#FFFFFF" stroke-width="0.7"/>
+    <line x1="223.50" y1="53.33" x2="236.50" y2="53.33" stroke="#FFFFFF" stroke-width="0.7"/>
+    <circle cx="225.50" cy="44.15" r="1.5" fill="#FFFFFF" stroke="#182230" stroke-width="0.6"/>
+    <circle cx="228.50" cy="47.81" r="1.5" fill="#FFFFFF" stroke="#182230" stroke-width="0.6"/>
+    <circle cx="231.50" cy="47.83" r="1.5" fill="#FFFFFF" stroke="#182230" stroke-width="0.6"/>
+    <circle cx="234.50" cy="41.95" r="1.5" fill="#FFFFFF" stroke="#182230" stroke-width="0.6"/>
+    <text x="230.00" y="36.35" class="t8" text-anchor="middle" xml:space="preserve">.22</text>
+    <rect x="239.50" y="52.92" width="13.00" height="67.08" fill="#0F766E"/>
+    <line x1="239.50" y1="86.67" x2="252.50" y2="86.67" stroke="#FFFFFF" stroke-width="0.7"/>
+    <line x1="239.50" y1="53.33" x2="252.50" y2="53.33" stroke="#FFFFFF" stroke-width="0.7"/>
+    <circle cx="241.50" cy="51.03" r="1.5" fill="#FFFFFF" stroke="#182230" stroke-width="0.6"/>
+    <circle cx="244.50" cy="54.13" r="1.5" fill="#FFFFFF" stroke="#182230" stroke-width="0.6"/>
+    <circle cx="247.50" cy="52.52" r="1.5" fill="#FFFFFF" stroke="#182230" stroke-width="0.6"/>
+    <circle cx="250.50" cy="54.23" r="1.5" fill="#FFFFFF" stroke="#182230" stroke-width="0.6"/>
+    <text x="246.00" y="45.43" class="t8" text-anchor="middle" xml:space="preserve">.20</text>
+    <rect x="255.50" y="54.24" width="13.00" height="65.76" fill="#87BAB6"/>
+    <line x1="255.50" y1="86.67" x2="268.50" y2="86.67" stroke="#FFFFFF" stroke-width="0.7"/>
+    <circle cx="257.50" cy="52.46" r="1.5" fill="#FFFFFF" stroke="#182230" stroke-width="0.6"/>
+    <circle cx="260.50" cy="55.17" r="1.5" fill="#FFFFFF" stroke="#182230" stroke-width="0.6"/>
+    <circle cx="263.50" cy="55.13" r="1.5" fill="#FFFFFF" stroke="#182230" stroke-width="0.6"/>
+    <circle cx="266.50" cy="54.44" r="1.5" fill="#FFFFFF" stroke="#182230" stroke-width="0.6"/>
+    <text x="262.00" y="46.86" class="t8" text-anchor="middle" xml:space="preserve">.20</text>
+    <text x="246.00" y="131.00" class="t8 b" text-anchor="middle" xml:space="preserve">Out L2</text>
+    <rect x="279.50" y="61.09" width="13.00" height="58.91" fill="#0B5FA5"/>
+    <line x1="279.50" y1="86.67" x2="292.50" y2="86.67" stroke="#FFFFFF" stroke-width="0.7"/>
+    <text x="286.00" y="57.09" class="t8" text-anchor="middle" xml:space="preserve">.18</text>
+    <rect x="295.50" y="75.63" width="13.00" height="44.37" fill="#0F766E"/>
+    <line x1="295.50" y1="86.67" x2="308.50" y2="86.67" stroke="#FFFFFF" stroke-width="0.7"/>
+    <text x="302.00" y="71.63" class="t8" text-anchor="middle" xml:space="preserve">.13</text>
+    <rect x="311.50" y="73.64" width="13.00" height="46.36" fill="#87BAB6"/>
+    <line x1="311.50" y1="86.67" x2="324.50" y2="86.67" stroke="#FFFFFF" stroke-width="0.7"/>
+    <text x="318.00" y="69.64" class="t8" text-anchor="middle" xml:space="preserve">.14</text>
+    <text x="284.88" y="131.00" class="t8 b" xml:space="preserve">Value E</text>
+    <text x="313.78" y="133.00" class="t8" xml:space="preserve">V</text>
+    <rect x="335.50" y="43.13" width="13.00" height="76.87" fill="#0B5FA5"/>
+    <line x1="335.50" y1="86.67" x2="348.50" y2="86.67" stroke="#FFFFFF" stroke-width="0.7"/>
+    <line x1="335.50" y1="53.33" x2="348.50" y2="53.33" stroke="#FFFFFF" stroke-width="0.7"/>
+    <text x="342.00" y="39.13" class="t8" text-anchor="middle" xml:space="preserve">.23</text>
+    <rect x="351.50" y="57.33" width="13.00" height="62.67" fill="#0F766E"/>
+    <line x1="351.50" y1="86.67" x2="364.50" y2="86.67" stroke="#FFFFFF" stroke-width="0.7"/>
+    <text x="358.00" y="53.33" class="t8" text-anchor="middle" xml:space="preserve">.19</text>
+    <rect x="367.50" y="53.28" width="13.00" height="66.72" fill="#87BAB6"/>
+    <line x1="367.50" y1="86.67" x2="380.50" y2="86.67" stroke="#FFFFFF" stroke-width="0.7"/>
+    <line x1="367.50" y1="53.33" x2="380.50" y2="53.33" stroke="#FFFFFF" stroke-width="0.7"/>
+    <text x="374.00" y="49.28" class="t8" text-anchor="middle" xml:space="preserve">.20</text>
+    <text x="340.88" y="131.00" class="t8 b" xml:space="preserve">Mass E</text>
+    <text x="368.45" y="133.00" class="t8" xml:space="preserve">M</text>
+    <line x1="218.00" y1="120.00" x2="386.00" y2="120.00" stroke="#182230" stroke-width="0.7"/>
+    <line x1="398.00" y1="30.00" x2="398.00" y2="134.00" stroke="#E2E8F0" stroke-width="0.7"/>
+    <rect x="414.00" y="38.00" width="14.00" height="69.28" fill="#0B5FA5"/>
+    <line x1="414.00" y1="76.14" x2="428.00" y2="76.14" stroke="#FFFFFF" stroke-width="0.7"/>
+    <text x="421.00" y="116.28" class="t8" text-anchor="middle" xml:space="preserve">−.18</text>
+    <rect x="432.00" y="38.00" width="14.00" height="21.45" fill="#0F766E"/>
+    <text x="439.00" y="68.45" class="t8" text-anchor="middle" xml:space="preserve">−.06</text>
+    <rect x="450.00" y="38.00" width="14.00" height="38.32" fill="#87BAB6"/>
+    <line x1="450.00" y1="76.14" x2="464.00" y2="76.14" stroke="#FFFFFF" stroke-width="0.7"/>
+    <text x="457.00" y="85.32" class="t8" text-anchor="middle" xml:space="preserve">−.10</text>
+    <line x1="409.00" y1="38.00" x2="469.00" y2="38.00" stroke="#182230" stroke-width="0.7"/>
+    <text x="406.00" y="40.80" class="t8 slate" text-anchor="end" xml:space="preserve">0</text>
+    <text x="421.21" y="131.00" class="t8 b" xml:space="preserve">Cross E</text>
+    <text x="451.45" y="133.00" class="t8" xml:space="preserve">X</text>
+    <text x="316.00" y="147.50" class="t8 slate" text-anchor="end" xml:space="preserve">L0 recip. del.</text>
+    <text x="358.00" y="147.50" class="t8 slate" text-anchor="end" xml:space="preserve">L0 L2</text>
+    <text x="413.00" y="147.50" class="t8 slate" text-anchor="end" xml:space="preserve">9 other layers</text>
+    <text x="468.00" y="147.50" class="t8 slate" text-anchor="end" xml:space="preserve">All 10 layers</text>
+    <line x1="200.00" y1="152.30" x2="468.00" y2="152.30" stroke="#CBD5E1" stroke-width="0.6"/>
+    <rect x="200.00" y="156.40" width="7.00" height="7.00" fill="#0B5FA5"/>
+    <text x="211.00" y="163.00" class="t8" xml:space="preserve">Count-Realloc</text>
+    <text x="316.00" y="163.00" class="t8 slate" text-anchor="end" xml:space="preserve">9,027</text>
+    <text x="358.00" y="163.00" class="t8 slate" text-anchor="end" xml:space="preserve">0.706</text>
+    <text x="413.00" y="163.00" class="t8 slate" text-anchor="end" xml:space="preserve">0.170</text>
+    <text x="468.00" y="163.00" class="t8 slate" text-anchor="end" xml:space="preserve">0.224</text>
+    <rect x="200.00" y="168.40" width="7.00" height="7.00" fill="#0F766E"/>
+    <text x="211.00" y="175.00" class="t8 b" xml:space="preserve">Witness (0 B)</text>
+    <text x="316.00" y="175.00" class="t8 b teal" text-anchor="end" xml:space="preserve">0</text>
+    <text x="358.00" y="175.00" class="t8 b teal" text-anchor="end" xml:space="preserve">−26.35%</text>
+    <text x="413.00" y="175.00" class="t8 b teal" text-anchor="end" xml:space="preserve">−2.47%</text>
+    <text x="468.00" y="175.00" class="t8 b teal" text-anchor="end" xml:space="preserve">−10.01%</text>
+    <rect x="200.00" y="180.40" width="7.00" height="7.00" fill="#87BAB6"/>
+    <text x="211.00" y="187.00" class="t8" xml:space="preserve">Witness+Val (18 B/head)</text>
+    <text x="316.00" y="187.00" class="t8 teal" text-anchor="end" xml:space="preserve">0</text>
+    <text x="358.00" y="187.00" class="t8 teal" text-anchor="end" xml:space="preserve">−31.56%</text>
+    <text x="413.00" y="187.00" class="t8 teal" text-anchor="end" xml:space="preserve">−2.67%</text>
+    <text x="468.00" y="187.00" class="t8 teal" text-anchor="end" xml:space="preserve">−11.79%</text>
+  </g>
+</svg>

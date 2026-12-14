@@ -1,0 +1,331 @@
+{
+  "schema": "v08_phase_c_results_v1",
+  "status": "POPULATED",
+  "split": "confirm_v08",
+  "seed": 20261212,
+  "n_boot": 100000,
+  "n_per_task": 64,
+  "abstract_summary": {
+    "h1_h6_snippet": "N=64/task; Qwen 16K no-replay H5 +17.86 pp and RULER-6 H6 +13.24 pp, both Holm p=0.00006",
+    "verdict_phrase": "significantly outperforms four-bit eviction without replay and KeyDiff on RULER-6; replay-matched gains on Qwen 16K and 4K did not survive six-hypothesis Holm correction (+6.11 pp [+0.86, +11.35] and +5.17 pp [+0.57, +9.73], Holm p=0.110), and SmolLM2 4K showed no detectable M4C difference (+0.05 pp)"
+  },
+  "hypotheses": [
+    {
+      "id": "H1",
+      "label": "H1: CF-Count-Realloc vs H2O-Q4+Replay",
+      "cell": "Qwen 16K (12.5%)",
+      "endpoint": "M4C",
+      "diff_pp": 6.11,
+      "ci_low_pp": 0.86,
+      "ci_high_pp": 11.35,
+      "p_raw": 0.02755972440275597,
+      "p_holm": 0.11023889761102389,
+      "sig": false,
+      "diff_pp_raw": 6.106770833333333,
+      "ci_low_pp_raw": 0.8593750000000004,
+      "ci_high_pp_raw": 11.354166666666668
+    },
+    {
+      "id": "H2",
+      "label": "H2: CF-Count-Realloc vs H2O-Q4+Replay",
+      "cell": "Qwen 4K (15%)",
+      "endpoint": "M4C",
+      "diff_pp": 5.17,
+      "ci_low_pp": 0.57,
+      "ci_high_pp": 9.73,
+      "p_raw": 0.03599964000359997,
+      "p_holm": 0.11023889761102389,
+      "sig": false,
+      "diff_pp_raw": 5.169270833333334,
+      "ci_low_pp_raw": 0.5729166666666674,
+      "ci_high_pp_raw": 9.7265625
+    },
+    {
+      "id": "H3",
+      "label": "H3: CF-Count-Realloc vs H2O-Q4+Replay",
+      "cell": "SmolLM2 4K (15%)",
+      "endpoint": "M4C",
+      "diff_pp": 0.05,
+      "ci_low_pp": -5.08,
+      "ci_high_pp": 5.14,
+      "p_raw": 0.989160108398916,
+      "p_holm": 0.989160108398916,
+      "sig": false,
+      "diff_pp_raw": 0.05208333333333315,
+      "ci_low_pp_raw": -5.078125,
+      "ci_high_pp_raw": 5.143229166666666
+    },
+    {
+      "id": "H4",
+      "label": "H4: CF-Phase vs CF-Count-Realloc",
+      "cell": "Qwen 16K (12.5%)",
+      "endpoint": "M4C",
+      "diff_pp": 4.06,
+      "ci_low_pp": -0.03,
+      "ci_high_pp": 8.18,
+      "p_raw": 0.05763942360576394,
+      "p_holm": 0.11527884721152788,
+      "sig": false,
+      "diff_pp_raw": 4.0625,
+      "ci_low_pp_raw": -0.026041666666666574,
+      "ci_high_pp_raw": 8.177083333333334
+    },
+    {
+      "id": "H5",
+      "label": "H5: CF-Count-Realloc (NR) vs H2O-Q4 (NR)",
+      "cell": "Qwen 16K (12.5%)",
+      "endpoint": "M4C",
+      "diff_pp": 17.86,
+      "ci_low_pp": 12.1,
+      "ci_high_pp": 23.66,
+      "p_raw": 9.99990000099999e-06,
+      "p_holm": 5.999940000599994e-05,
+      "sig": true,
+      "diff_pp_raw": 17.864583333333332,
+      "ci_low_pp_raw": 12.096354166666668,
+      "ci_high_pp_raw": 23.658854166666668
+    },
+    {
+      "id": "H6",
+      "label": "H6: CF-Count-Realloc vs KeyDiff",
+      "cell": "Qwen 16K RULER",
+      "endpoint": "RULER-6",
+      "diff_pp": 13.24,
+      "ci_low_pp": 9.75,
+      "ci_high_pp": 16.75,
+      "p_raw": 9.99990000099999e-06,
+      "p_holm": 5.999940000599994e-05,
+      "sig": true,
+      "diff_pp_raw": 13.237847222222223,
+      "ci_low_pp_raw": 9.748263888888888,
+      "ci_high_pp_raw": 16.75347222222222
+    }
+  ],
+  "secondary_contrasts": [
+    {
+      "id": "S1",
+      "label": "CF-Witness \u2212 CF-Count-Realloc",
+      "cell": "Qwen 16K (12.5%)",
+      "endpoint": "M4C",
+      "diff_pp": 1.67,
+      "ci_low_pp": -2.24,
+      "ci_high_pp": 5.57,
+      "p_raw": 0.4163358366416336,
+      "diff_pp_raw": 1.6666666666666667,
+      "ci_low_pp_raw": -2.239583333333334,
+      "ci_high_pp_raw": 5.572916666666666
+    },
+    {
+      "id": "S2",
+      "label": "CF-Witness+Val \u2212 CF-Witness",
+      "cell": "Qwen 16K (12.5%)",
+      "endpoint": "M4C",
+      "diff_pp": -1.32,
+      "ci_low_pp": -5.23,
+      "ci_high_pp": 2.59,
+      "p_raw": 0.5121848781512185,
+      "diff_pp_raw": -1.3151041666666667,
+      "ci_low_pp_raw": -5.234374999999999,
+      "ci_high_pp_raw": 2.591145833333333
+    },
+    {
+      "id": "S3",
+      "label": "CF-Witness+Val \u2212 CF-Count-Realloc",
+      "cell": "Qwen 4K (15%)",
+      "endpoint": "M4C",
+      "diff_pp": -3.55,
+      "ci_low_pp": -6.73,
+      "ci_high_pp": -0.48,
+      "p_raw": 0.027579724202757974,
+      "diff_pp_raw": -3.5546875,
+      "ci_low_pp_raw": -6.731770833333334,
+      "ci_high_pp_raw": -0.48177083333333337
+    }
+  ],
+  "phase_promotion_gate": {
+    "decision": "KEEP_COUNT_REALLOC",
+    "h4_m4c_diff_pp": 4.06,
+    "h4_p_holm": 0.11527884721152788,
+    "h4_qa_diff_pp": 6.25,
+    "h4_delta_nll": 0.002759361611588164,
+    "h4_latency_ratio": 2.0216143393952453,
+    "checks": {
+      "clears_holm_superiority": false,
+      "meets_meaningful_margin": true,
+      "no_critical_qa_regression": true,
+      "no_critical_ppl_regression": true,
+      "within_latency_limit": false
+    }
+  },
+  "table1_cells": {
+    "qwen_16k": [
+      {
+        "method": "Full KV (100% BF16)",
+        "needle": "0.922",
+        "overflow": "0.859",
+        "fwe": "0.887",
+        "qa_cont": "0.703",
+        "m4c": "0.843",
+        "ppl": "7.86",
+        "ruler6": "0.639"
+      },
+      {
+        "method": "H2O-Q4 (no replay)",
+        "needle": "0.016",
+        "overflow": "0.484",
+        "fwe": "0.645",
+        "qa_cont": "0.328",
+        "m4c": "0.368",
+        "ppl": "7.92",
+        "ruler6": "\u2014"
+      },
+      {
+        "method": "H2O-Q4 + Replay",
+        "needle": "0.859",
+        "overflow": "0.531",
+        "fwe": "0.598",
+        "qa_cont": "0.516",
+        "m4c": "0.626",
+        "ppl": "7.93",
+        "ruler6": "0.490"
+      },
+      {
+        "method": "KeyDiff (BF16)",
+        "needle": "\u2014",
+        "overflow": "\u2014",
+        "fwe": "\u2014",
+        "qa_cont": "\u2014",
+        "m4c": "\u2014",
+        "ppl": "\u2014",
+        "ruler6": "0.370"
+      },
+      {
+        "method": "CF-Count-Realloc (no replay)",
+        "needle": "0.359",
+        "overflow": "0.500",
+        "fwe": "0.844",
+        "qa_cont": "0.484",
+        "m4c": "0.547",
+        "ppl": "7.97",
+        "ruler6": "\u2014"
+      },
+      {
+        "method": "CF-Count (fixed 44 B control)",
+        "needle": "0.953",
+        "overflow": "0.484",
+        "fwe": "0.817",
+        "qa_cont": "0.547",
+        "m4c": "0.700",
+        "ppl": "7.99",
+        "ruler6": "\u2014"
+      },
+      {
+        "method": "CF-Count-Realloc (default)",
+        "needle": "0.969",
+        "overflow": "0.469",
+        "fwe": "0.795",
+        "qa_cont": "0.516",
+        "m4c": "0.687",
+        "ppl": "7.97",
+        "ruler6": "0.503"
+      },
+      {
+        "method": "CF-Phase (4-band extension)",
+        "needle": "0.922",
+        "overflow": "0.594",
+        "fwe": "0.817",
+        "qa_cont": "0.578",
+        "m4c": "0.728",
+        "ppl": "7.99",
+        "ruler6": "\u2014"
+      },
+      {
+        "method": "CF-Witness (L0 0 B cert.)",
+        "needle": "0.922",
+        "overflow": "0.500",
+        "fwe": "0.846",
+        "qa_cont": "0.547",
+        "m4c": "0.704",
+        "ppl": "7.97",
+        "ruler6": "0.508"
+      },
+      {
+        "method": "CF-Witness+Val (L0 18 B res.)",
+        "needle": "0.922",
+        "overflow": "0.484",
+        "fwe": "0.825",
+        "qa_cont": "0.531",
+        "m4c": "0.691",
+        "ppl": "7.97",
+        "ruler6": "0.531"
+      }
+    ],
+    "qwen_4k": [
+      {
+        "method": "Full KV (100% BF16)",
+        "needle": "0.953",
+        "overflow": "0.953",
+        "fwe": "0.871",
+        "qa_cont": "0.797",
+        "m4c": "0.893",
+        "ppl": "7.26"
+      },
+      {
+        "method": "H2O-Q4 + Replay",
+        "needle": "0.953",
+        "overflow": "0.672",
+        "fwe": "0.523",
+        "qa_cont": "0.797",
+        "m4c": "0.736",
+        "ppl": "7.38"
+      },
+      {
+        "method": "CF-Count-Realloc (default)",
+        "needle": "0.953",
+        "overflow": "0.625",
+        "fwe": "0.777",
+        "qa_cont": "0.797",
+        "m4c": "0.788",
+        "ppl": "7.37"
+      },
+      {
+        "method": "CF-Witness+Val (L0 18 B res.)",
+        "needle": "0.938",
+        "overflow": "0.578",
+        "fwe": "0.744",
+        "qa_cont": "0.750",
+        "m4c": "0.752",
+        "ppl": "7.38"
+      }
+    ],
+    "smollm2_4k": [
+      {
+        "method": "Full KV (100% BF16)",
+        "needle": "1.000",
+        "overflow": "0.359",
+        "fwe": "0.427",
+        "qa_cont": "0.578",
+        "m4c": "0.591",
+        "ppl": "7.65"
+      },
+      {
+        "method": "H2O-Q4 + Replay",
+        "needle": "0.906",
+        "overflow": "0.516",
+        "fwe": "0.303",
+        "qa_cont": "0.562",
+        "m4c": "0.572",
+        "ppl": "7.99"
+      },
+      {
+        "method": "CF-Count-Realloc (default)",
+        "needle": "0.969",
+        "overflow": "0.406",
+        "fwe": "0.336",
+        "qa_cont": "0.578",
+        "m4c": "0.572",
+        "ppl": "7.77"
+      }
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+# Core dependencies for the full reference implementation and test suite under code/
+torch>=2.0
+transformers>=4.45
+numpy>=1.24
+scipy>=1.10
+pytest>=7.0
+
+# Optional corpus-builder dependencies (code/scripts/build_confirm_v08_corpus.py):
+# datasets>=2.18
+# pyarrow>=14.0

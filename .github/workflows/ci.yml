@@ -1,0 +1,28 @@
+name: Verify Release Bundle
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Verify SHA256SUMS manifest
+        run: sha256sum -c SHA256SUMS.txt
+      - name: Verify locked bundle digests and Tables 1-2
+        run: python3 code/verify_bundle.py
+      - name: Verify standalone kv_ledger CLI
+        run: |
+          python3 -m kv_ledger.cli verify
+          python3 -m kv_ledger.cli eq9 --model qwen2.5-3b --length 16384 --budget-pct 12.5
+          python3 -m kv_ledger.cli eq9 --model smollm2-1.7b --length 4096 --budget-pct 15.0
+      - name: Run zero-dependency byte-ledger unit tests
+        run: |
+          python3 -m pip install --quiet pytest
+          python3 -m pytest
